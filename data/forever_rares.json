@@ -1,3 +1,4 @@
 [
-  {"id":3736,"name":"Destripador Oscuro Mordenthal","level":23,"elite":false,"spawns":[[1,1966.56,-2623.3],[1,1866.44,-2613.5],[1,1901.67,-2638.67]],"reports":[8]}
+  {"id":3736,"name":"Destripador Oscuro Mordenthal","level":23,"elite":false,"spawns":[[1,1966.56,-2623.3],[1,1866.44,-2613.5],[1,1901.67,-2638.67]],"reports":[8]},
+  {"id":217836,"name":"Needletooth","level":35,"elite":false,"spawns":[[0,-1754.43,-3382.87],[0,-1753.71,-3329.13]],"tracks":[],"reports":[12]}
 ]
